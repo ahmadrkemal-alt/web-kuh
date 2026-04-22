@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopIsle Top Up Game</title>
+
+<link rel="stylesheet" href="kemal.css">
+</head>
+<body>
+
+<header>malRabbani Top Up Game</header>
+
+<div class="container">
+
+<h2>Pilih Game</h2>
+<div class="games" id="gameList"></div>
+
+<div class="form">
+<h2>Form Top Up</h2>
+
+<input type="text" id="playerID" placeholder="Masukkan ID Player">
+
+<select id="nominal">
+<option value="">Pilih Nominal</option>
+<option>50.000</option>
+<option>100.000</option>
+<option>200.000</option>
+<option>500.000</option>
+</select>
+
+<h3 style="margin-top:15px;">Metode Pembayaran</h3>
+<select id="payment">
+<option value="">Pilih Pembayaran</option>
+
+<optgroup label="E-Wallet">
+<option>DANA</option>
+<option>OVO</option>
+<option>GoPay</option>
+<option>ShopeePay</option>
+<option>LinkAja</option>
+</optgroup>
+
+<optgroup label="M-Banking">
+<option>BCA</option>
+<option>BRI</option>
+<option>Mandiri</option>
+<option>BNI</option>
+</optgroup>
+
+<option>QRIS (Semua E-Wallet)</option>
+</select>
+
+<button onclick="order()">Beli Sekarang</button>
+</div>
+
+</div>
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+<h3>✅ Pesanan Berhasil!</h3>
+<p id="detail"></p>
+<button onclick="closePopup()">Tutup</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
